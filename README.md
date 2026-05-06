@@ -106,8 +106,6 @@ High quality streams (1080p+) on YouTube have separate video and audio tracks. f
 ```
 Play_in_VLC/
 ├── yt_vlc.py          # Main application source
-├── YT-VLC.spec        # PyInstaller build spec
-├── build/             # PyInstaller build artifacts
 └── dist/              # Compiled .exe output
 ```
 
